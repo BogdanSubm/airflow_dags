@@ -10,6 +10,7 @@ on:
     types:
       - opened
       - synchronize
+      - reopened
 
 jobs:
   auto-approve-and-merge:
