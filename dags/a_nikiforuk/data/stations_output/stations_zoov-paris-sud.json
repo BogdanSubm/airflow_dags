@@ -1,0 +1,1107 @@
+{
+  "stations": [
+    {
+      "name": "Gare RER Orsay Ville",
+      "latitude": 48.69745,
+      "longitude": 2.182433,
+      "bikes": 0,
+      "free": 15,
+      "timestamp": "2025-05-12 14:28:00.206873+00:00",
+      "extra": {
+        "uid": "bp37cq2beu4u439pvkr0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 15,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=bp37cq2beu4u439pvkr0",
+          "ios": "https://link.zoov.eu/app?sid=bp37cq2beu4u439pvkr0"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Villebon Atelier PROD",
+      "latitude": 48.68737,
+      "longitude": 2.20869,
+      "bikes": 0,
+      "free": 9,
+      "timestamp": "2025-05-12 14:28:00.206919+00:00",
+      "extra": {
+        "uid": "cj8h7ui412uq7pu3obcg",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=cj8h7ui412uq7pu3obcg",
+          "ios": "https://link.zoov.eu/app?sid=cj8h7ui412uq7pu3obcg"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "AgroParisTech-INRAE",
+      "latitude": 48.71429,
+      "longitude": 2.19582,
+      "bikes": 0,
+      "free": 10,
+      "timestamp": "2025-05-12 14:28:00.206936+00:00",
+      "extra": {
+        "uid": "clkrs9mb4d6ggn4r3l8g",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs9mb4d6ggn4r3l8g",
+          "ios": "https://link.zoov.eu/app?sid=clkrs9mb4d6ggn4r3l8g"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Gif Tennis Chevry",
+      "latitude": 48.685632,
+      "longitude": 2.121964,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.206952+00:00",
+      "extra": {
+        "uid": "clkrs96ko42384m69o6g",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs96ko42384m69o6g",
+          "ios": "https://link.zoov.eu/app?sid=clkrs96ko42384m69o6g"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "U-PSud Pharma",
+      "latitude": 48.71102,
+      "longitude": 2.17237,
+      "bikes": 0,
+      "free": 10,
+      "timestamp": "2025-05-12 14:28:00.206968+00:00",
+      "extra": {
+        "uid": "clkrs9eb4d6slf4c9130",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs9eb4d6slf4c9130",
+          "ios": "https://link.zoov.eu/app?sid=clkrs9eb4d6slf4c9130"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "U-PSud - Entr\u00e9e Bures",
+      "latitude": 48.698858,
+      "longitude": 2.164253,
+      "bikes": 0,
+      "free": 15,
+      "timestamp": "2025-05-12 14:28:00.206983+00:00",
+      "extra": {
+        "uid": "clkrs991qn4m574a44pg",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 15,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs991qn4m574a44pg",
+          "ios": "https://link.zoov.eu/app?sid=clkrs991qn4m574a44pg"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Orsay Grille noir",
+      "latitude": 48.69631,
+      "longitude": 2.1953,
+      "bikes": 0,
+      "free": 10,
+      "timestamp": "2025-05-12 14:28:00.206997+00:00",
+      "extra": {
+        "uid": "clkrsamb4d6ggn4r3ll0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsamb4d6ggn4r3ll0",
+          "ios": "https://link.zoov.eu/app?sid=clkrsamb4d6ggn4r3ll0"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Gif L'Abbaye",
+      "latitude": 48.69724,
+      "longitude": 2.12975,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207011+00:00",
+      "extra": {
+        "uid": "clkrs96b4d6ggn4r3l4g",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs96b4d6ggn4r3l4g",
+          "ios": "https://link.zoov.eu/app?sid=clkrs96b4d6ggn4r3l4g"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "U-PSud - Residence",
+      "latitude": 48.70165,
+      "longitude": 2.16595,
+      "bikes": 0,
+      "free": 25,
+      "timestamp": "2025-05-12 14:28:00.207023+00:00",
+      "extra": {
+        "uid": "clkrsbeb4d6ggn4r3ltg",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 25,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsbeb4d6ggn4r3ltg",
+          "ios": "https://link.zoov.eu/app?sid=clkrsbeb4d6ggn4r3ltg"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Gif Chevry",
+      "latitude": 48.68824,
+      "longitude": 2.11591,
+      "bikes": 0,
+      "free": 15,
+      "timestamp": "2025-05-12 14:28:00.207037+00:00",
+      "extra": {
+        "uid": "clkrsb11qn4m574a4540",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 15,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsb11qn4m574a4540",
+          "ios": "https://link.zoov.eu/app?sid=clkrsb11qn4m574a4540"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Gif Champagne Courcelle",
+      "latitude": 48.70094,
+      "longitude": 2.10651,
+      "bikes": 0,
+      "free": 10,
+      "timestamp": "2025-05-12 14:28:00.207049+00:00",
+      "extra": {
+        "uid": "clkrsamb4d6slf4c919g",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsamb4d6slf4c919g",
+          "ios": "https://link.zoov.eu/app?sid=clkrsamb4d6slf4c919g"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Orsay Ville R\u00e9publique",
+      "latitude": 48.69657,
+      "longitude": 2.18494,
+      "bikes": 0,
+      "free": 10,
+      "timestamp": "2025-05-12 14:28:00.207061+00:00",
+      "extra": {
+        "uid": "clkrsap1qn4m574a4520",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsap1qn4m574a4520",
+          "ios": "https://link.zoov.eu/app?sid=clkrsap1qn4m574a4520"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Bures Ch\u00e2teau de la Vierge",
+      "latitude": 48.68911,
+      "longitude": 2.1552,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207075+00:00",
+      "extra": {
+        "uid": "clkrs8mb4d6ggn4r3l0g",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs8mb4d6ggn4r3l0g",
+          "ios": "https://link.zoov.eu/app?sid=clkrs8mb4d6ggn4r3l0g"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Villebon Henri Dunant",
+      "latitude": 48.70312,
+      "longitude": 2.24354,
+      "bikes": 0,
+      "free": 6,
+      "timestamp": "2025-05-12 14:28:00.207088+00:00",
+      "extra": {
+        "uid": "clkrsamb4d6slf4c91h0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 6,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsamb4d6slf4c91h0",
+          "ios": "https://link.zoov.eu/app?sid=clkrsamb4d6slf4c91h0"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Bures Square Nerini",
+      "latitude": 48.69987,
+      "longitude": 2.15378,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207101+00:00",
+      "extra": {
+        "uid": "clkrs891qn4m574a441g",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs891qn4m574a441g",
+          "ios": "https://link.zoov.eu/app?sid=clkrs891qn4m574a441g"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Gare RER Gif SUD",
+      "latitude": 48.69793,
+      "longitude": 2.13711,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207113+00:00",
+      "extra": {
+        "uid": "clkrs9ub4d6ggn4r3lag",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs9ub4d6ggn4r3lag",
+          "ios": "https://link.zoov.eu/app?sid=clkrs9ub4d6ggn4r3lag"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Villebon Rue des Pivoines",
+      "latitude": 48.70042,
+      "longitude": 2.24148,
+      "bikes": 0,
+      "free": 15,
+      "timestamp": "2025-05-12 14:28:00.207125+00:00",
+      "extra": {
+        "uid": "clkrs8eb4d6slf4c90n0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 15,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs8eb4d6slf4c90n0",
+          "ios": "https://link.zoov.eu/app?sid=clkrs8eb4d6slf4c90n0"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Gare RER La Hacquini\u00e8re NORD",
+      "latitude": 48.69489,
+      "longitude": 2.1533,
+      "bikes": 0,
+      "free": 10,
+      "timestamp": "2025-05-12 14:28:00.207138+00:00",
+      "extra": {
+        "uid": "clkrsa6ko42384m69of0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsa6ko42384m69of0",
+          "ios": "https://link.zoov.eu/app?sid=clkrsa6ko42384m69of0"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Gif March\u00e9",
+      "latitude": 48.70085,
+      "longitude": 2.13569,
+      "bikes": 0,
+      "free": 10,
+      "timestamp": "2025-05-12 14:28:00.207152+00:00",
+      "extra": {
+        "uid": "clkrsaub4d6ggn4r3ln0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "normal_bikes": 0,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsaub4d6ggn4r3ln0",
+          "ios": "https://link.zoov.eu/app?sid=clkrsaub4d6ggn4r3ln0"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Bures Aristide Briant",
+      "latitude": 48.69621,
+      "longitude": 2.14615,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207165+00:00",
+      "extra": {
+        "uid": "clkrs8mb4d6slf4c90t0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs8mb4d6slf4c90t0",
+          "ios": "https://link.zoov.eu/app?sid=clkrs8mb4d6slf4c90t0"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Bures - R\u00e9sidence de l'\u00eele",
+      "latitude": 48.69847,
+      "longitude": 2.15805,
+      "bikes": 0,
+      "free": 15,
+      "timestamp": "2025-05-12 14:28:00.207178+00:00",
+      "extra": {
+        "uid": "clkrs9ub4d6ggn4r3lcg",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 15,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs9ub4d6ggn4r3lcg",
+          "ios": "https://link.zoov.eu/app?sid=clkrs9ub4d6ggn4r3lcg"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Palaiseau Camille Claudel",
+      "latitude": 48.71714,
+      "longitude": 2.2346,
+      "bikes": 0,
+      "free": 10,
+      "timestamp": "2025-05-12 14:28:00.207191+00:00",
+      "extra": {
+        "uid": "clkrsb6ko42384m69ong",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "normal_bikes": 0,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsb6ko42384m69ong",
+          "ios": "https://link.zoov.eu/app?sid=clkrsb6ko42384m69ong"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Gare RER Gif NORD",
+      "latitude": 48.69853,
+      "longitude": 2.13677,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207204+00:00",
+      "extra": {
+        "uid": "clkrsbeb4d6ggn4r3lvg",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsbeb4d6ggn4r3lvg",
+          "ios": "https://link.zoov.eu/app?sid=clkrsbeb4d6ggn4r3lvg"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Bures Rue de Gometz",
+      "latitude": 48.69072,
+      "longitude": 2.15068,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207488+00:00",
+      "extra": {
+        "uid": "clkrs8uko42384m69o2g",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs8uko42384m69o2g",
+          "ios": "https://link.zoov.eu/app?sid=clkrs8uko42384m69o2g"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Gif Feuillarde",
+      "latitude": 48.6788,
+      "longitude": 2.10724,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207502+00:00",
+      "extra": {
+        "uid": "clkrsaub4d6ggn4r3lp0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "normal_bikes": 0,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsaub4d6ggn4r3lp0",
+          "ios": "https://link.zoov.eu/app?sid=clkrsaub4d6ggn4r3lp0"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Gare RER Bures SUD",
+      "latitude": 48.69548,
+      "longitude": 2.16293,
+      "bikes": 0,
+      "free": 10,
+      "timestamp": "2025-05-12 14:28:00.207515+00:00",
+      "extra": {
+        "uid": "clkrsaeb4d6slf4c917g",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "normal_bikes": 0,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsaeb4d6slf4c917g",
+          "ios": "https://link.zoov.eu/app?sid=clkrsaeb4d6slf4c917g"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Gare RER Palaiseau NORD",
+      "latitude": 48.717438,
+      "longitude": 2.245859,
+      "bikes": 0,
+      "free": 15,
+      "timestamp": "2025-05-12 14:28:00.207527+00:00",
+      "extra": {
+        "uid": "clkrsbh1qn4m574a4560",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 15,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsbh1qn4m574a4560",
+          "ios": "https://link.zoov.eu/app?sid=clkrsbh1qn4m574a4560"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Gif Lyc\u00e9e Vall\u00e9e Chevreuse",
+      "latitude": 48.70048,
+      "longitude": 2.09902,
+      "bikes": 0,
+      "free": 15,
+      "timestamp": "2025-05-12 14:28:00.207541+00:00",
+      "extra": {
+        "uid": "clkrsa11qn4m574a44tg",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 15,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsa11qn4m574a44tg",
+          "ios": "https://link.zoov.eu/app?sid=clkrsa11qn4m574a44tg"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Gare RER Orsay Le Guichet",
+      "latitude": 48.704779,
+      "longitude": 2.191249,
+      "bikes": 0,
+      "free": 10,
+      "timestamp": "2025-05-12 14:28:00.207555+00:00",
+      "extra": {
+        "uid": "clkrs9ub4d6ggn4r3leg",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs9ub4d6ggn4r3leg",
+          "ios": "https://link.zoov.eu/app?sid=clkrs9ub4d6ggn4r3leg"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Gare RER Loz\u00e8re NORD",
+      "latitude": 48.70624,
+      "longitude": 2.21174,
+      "bikes": 0,
+      "free": 10,
+      "timestamp": "2025-05-12 14:28:00.207569+00:00",
+      "extra": {
+        "uid": "clkrsa6b4d6slf4c915g",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "normal_bikes": 0,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsa6b4d6slf4c915g",
+          "ios": "https://link.zoov.eu/app?sid=clkrsa6b4d6slf4c915g"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "U-PSud Parc Club",
+      "latitude": 48.70963,
+      "longitude": 2.1771,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207583+00:00",
+      "extra": {
+        "uid": "clkrs8uko42384m69o4g",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs8uko42384m69o4g",
+          "ios": "https://link.zoov.eu/app?sid=clkrs8uko42384m69o4g"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Orsay Ville Cin\u00e9ma Tati",
+      "latitude": 48.69864,
+      "longitude": 2.1893,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207597+00:00",
+      "extra": {
+        "uid": "clkrsaub4d6slf4c91j0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsaub4d6slf4c91j0",
+          "ios": "https://link.zoov.eu/app?sid=clkrsaub4d6slf4c91j0"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "U-PSud - entr\u00e9e Orsay",
+      "latitude": 48.69924,
+      "longitude": 2.18117,
+      "bikes": 0,
+      "free": 15,
+      "timestamp": "2025-05-12 14:28:00.207611+00:00",
+      "extra": {
+        "uid": "clkrsbeb4d6slf4c91l0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 15,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsbeb4d6slf4c91l0",
+          "ios": "https://link.zoov.eu/app?sid=clkrsbeb4d6slf4c91l0"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Villebon Mairie",
+      "latitude": 48.69992,
+      "longitude": 2.22715,
+      "bikes": 0,
+      "free": 10,
+      "timestamp": "2025-05-12 14:28:00.207625+00:00",
+      "extra": {
+        "uid": "clkrsb6b4d6ggn4r3lr0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsb6b4d6ggn4r3lr0",
+          "ios": "https://link.zoov.eu/app?sid=clkrsb6b4d6ggn4r3lr0"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Villebon Place des Suisses",
+      "latitude": 48.69965,
+      "longitude": 2.21384,
+      "bikes": 0,
+      "free": 10,
+      "timestamp": "2025-05-12 14:28:00.207638+00:00",
+      "extra": {
+        "uid": "clkrsb6ko42384m69ol0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsb6ko42384m69ol0",
+          "ios": "https://link.zoov.eu/app?sid=clkrsb6ko42384m69ol0"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Ensta",
+      "latitude": 48.71032,
+      "longitude": 2.22039,
+      "bikes": 0,
+      "free": 6,
+      "timestamp": "2025-05-12 14:28:00.207651+00:00",
+      "extra": {
+        "uid": "clkrsamb4d6ggn4r3lj0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 6,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsamb4d6ggn4r3lj0",
+          "ios": "https://link.zoov.eu/app?sid=clkrsamb4d6ggn4r3lj0"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Polytech-RU",
+      "latitude": 48.70951,
+      "longitude": 2.17129,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207666+00:00",
+      "extra": {
+        "uid": "clkrs8p1qn4m574a44l0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs8p1qn4m574a44l0",
+          "ios": "https://link.zoov.eu/app?sid=clkrs8p1qn4m574a44l0"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Saclay CEA-EST",
+      "latitude": 48.72432,
+      "longitude": 2.1564,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207680+00:00",
+      "extra": {
+        "uid": "clkrs96b4d6slf4c90v0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs96b4d6slf4c90v0",
+          "ios": "https://link.zoov.eu/app?sid=clkrs96b4d6slf4c90v0"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "U-PSud COUM",
+      "latitude": 48.712545,
+      "longitude": 2.158433,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207694+00:00",
+      "extra": {
+        "uid": "clkrs9eb4d6slf4c9110",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs9eb4d6slf4c9110",
+          "ios": "https://link.zoov.eu/app?sid=clkrs9eb4d6slf4c9110"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Bures Charles de Gaulle",
+      "latitude": 48.69758,
+      "longitude": 2.14716,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207707+00:00",
+      "extra": {
+        "uid": "clkrs8mb4d6slf4c90p0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs8mb4d6slf4c90p0",
+          "ios": "https://link.zoov.eu/app?sid=clkrs8mb4d6slf4c90p0"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Bures Rue de la Guyonnerie",
+      "latitude": 48.70273,
+      "longitude": 2.15693,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207719+00:00",
+      "extra": {
+        "uid": "clkrs8eb4d6ggn4r3kug",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs8eb4d6ggn4r3kug",
+          "ios": "https://link.zoov.eu/app?sid=clkrs8eb4d6ggn4r3kug"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Telecom",
+      "latitude": 48.71231,
+      "longitude": 2.20126,
+      "bikes": 0,
+      "free": 15,
+      "timestamp": "2025-05-12 14:28:00.207732+00:00",
+      "extra": {
+        "uid": "clkrsamb4d6ggn4r3lh0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 15,
+        "normal_bikes": 0,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsamb4d6ggn4r3lh0",
+          "ios": "https://link.zoov.eu/app?sid=clkrsamb4d6ggn4r3lh0"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "U-PSud - Joseph Peres",
+      "latitude": 48.70344,
+      "longitude": 2.18152,
+      "bikes": 0,
+      "free": 15,
+      "timestamp": "2025-05-12 14:28:00.207742+00:00",
+      "extra": {
+        "uid": "clkrs96b4d6ggn4r3l6g",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 15,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs96b4d6ggn4r3l6g",
+          "ios": "https://link.zoov.eu/app?sid=clkrs96b4d6ggn4r3l6g"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Gare RER La Hacquini\u00e8re SUD",
+      "latitude": 48.69466,
+      "longitude": 2.15303,
+      "bikes": 0,
+      "free": 7,
+      "timestamp": "2025-05-12 14:28:00.207754+00:00",
+      "extra": {
+        "uid": "clkrsaeko42384m69oh0",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 7,
+        "normal_bikes": 0,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsaeko42384m69oh0",
+          "ios": "https://link.zoov.eu/app?sid=clkrsaeko42384m69oh0"
+        },
+        "virtual": false
+      }
+    },
+    {
+      "name": "Gif Le Moulon",
+      "latitude": 48.71109,
+      "longitude": 2.16222,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207765+00:00",
+      "extra": {
+        "uid": "clkrs8ub4d6ggn4r3l2g",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs8ub4d6ggn4r3l2g",
+          "ios": "https://link.zoov.eu/app?sid=clkrs8ub4d6ggn4r3l2g"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "U-PSud - Restau U",
+      "latitude": 48.70218,
+      "longitude": 2.17914,
+      "bikes": 0,
+      "free": 5,
+      "timestamp": "2025-05-12 14:28:00.207777+00:00",
+      "extra": {
+        "uid": "clkrs991qn4m574a44ng",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 5,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs991qn4m574a44ng",
+          "ios": "https://link.zoov.eu/app?sid=clkrs991qn4m574a44ng"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Gare RER Loz\u00e8re SUD",
+      "latitude": 48.70583,
+      "longitude": 2.21259,
+      "bikes": 0,
+      "free": 10,
+      "timestamp": "2025-05-12 14:28:00.207788+00:00",
+      "extra": {
+        "uid": "clkrs9h1qn4m574a44rg",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrs9h1qn4m574a44rg",
+          "ios": "https://link.zoov.eu/app?sid=clkrs9h1qn4m574a44rg"
+        },
+        "virtual": true
+      }
+    },
+    {
+      "name": "Gare RER Bures NORD",
+      "latitude": 48.69582,
+      "longitude": 2.16285,
+      "bikes": 0,
+      "free": 10,
+      "timestamp": "2025-05-12 14:28:00.207800+00:00",
+      "extra": {
+        "uid": "clkrsa91qn4m574a44vg",
+        "renting": true,
+        "returning": true,
+        "last_updated": 1747060027,
+        "slots": 10,
+        "ebikes": 0,
+        "has_ebikes": true,
+        "normal_bikes": 0,
+        "rental_uris": {
+          "android": "https://link.zoov.eu/app?sid=clkrsa91qn4m574a44vg",
+          "ios": "https://link.zoov.eu/app?sid=clkrsa91qn4m574a44vg"
+        },
+        "virtual": false
+      }
+    }
+  ]
+}

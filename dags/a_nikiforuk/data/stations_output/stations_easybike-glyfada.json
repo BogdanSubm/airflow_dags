@@ -1,0 +1,1 @@
+{"stations": [{"name": "Plateia Vergoti", "latitude": 37.870005690376, "longitude": 23.73609087944, "bikes": 4, "free": 0, "timestamp": "2025-05-12 14:01:07.495186+00:00", "extra": {"slots": 10}}, {"name": "Diadoxou Pavlou", "latitude": 37.86442837757, "longitude": 23.744373540878, "bikes": 3, "free": 1, "timestamp": "2025-05-12 14:01:07.495204+00:00", "extra": {"slots": 10}}]}

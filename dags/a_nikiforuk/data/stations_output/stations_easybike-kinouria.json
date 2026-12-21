@@ -1,0 +1,1 @@
+{"stations": [{"name": "Plaka", "latitude": 37.147670430519, "longitude": 22.893372993469, "bikes": 2, "free": 0, "timestamp": "2025-05-12 14:01:14.202702+00:00", "extra": {"slots": 4}}, {"name": "Leonidio", "latitude": 37.166986388269, "longitude": 22.858439903259, "bikes": 2, "free": 1, "timestamp": "2025-05-12 14:01:14.202720+00:00", "extra": {"slots": 6}}]}
