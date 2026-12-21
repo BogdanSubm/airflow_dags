@@ -1,0 +1,1 @@
+{"stations": [{"name": "Perifereia", "latitude": 39.500448745433, "longitude": 20.263585071564, "bikes": 0, "free": 0, "timestamp": "2025-05-12 14:01:08.666645+00:00", "extra": {"slots": 2}}, {"name": "Limani", "latitude": 39.489387682299, "longitude": 20.258757095337, "bikes": 2, "free": 0, "timestamp": "2025-05-12 14:01:08.666665+00:00", "extra": {"slots": 4}}]}

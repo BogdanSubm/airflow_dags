@@ -1,0 +1,1 @@
+{"stations": [{"name": "VerdeCiclos1", "latitude": 42.603608, "longitude": -8.645151, "bikes": 6, "free": 2, "timestamp": "2025-05-12 14:24:05.168180+00:00", "extra": {"uid": 1, "normal_bikes": 0, "ebikes": 6, "slots": 8, "online": true}}]}
