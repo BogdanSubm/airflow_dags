@@ -1,8 +1,8 @@
 from datetime import datetime
 
 from airflow import DAG
+from airflow.operators.bash import BashOperator
 from airflow.operators.empty import EmptyOperator
-from airflow.providers.apache.spark.operators.spark_submit import SparkSubmitOperator
 
 DEFAULT_ARGS = {
     'owner': 'a_nikiforuk',
@@ -25,24 +25,23 @@ with DAG(
     dag_start = EmptyOperator(task_id='dag_start')
     dag_end = EmptyOperator(task_id='dag_end')
 
-    build_obt = SparkSubmitOperator(
+    build_obt = BashOperator(
         task_id='build_obt',
-        application='/opt/airflow/dags/a_nikiforuk/a_nikiforuk_build_obt.py',
-        name='a_nikiforuk_citybikes_obt',
-        conn_id='spark_default',
-        verbose=True,
-        jars='/opt/airflow/dags/a_nikiforuk/postgresql-42.7.2.jar',
-        conf={
-            'spark.master': 'spark://172.20.20.15:7077',
-            'spark.executor.memory': '1g',
-            'spark.driver.memory': '1g',
-        },
-        application_args=[
-            '{{ conn.conn_pg.host }}',
-            '{{ conn.conn_pg.port }}',
-            '{{ conn.conn_pg.login }}',
-            '{{ conn.conn_pg.password }}',
-        ],
+        bash_command=(
+            'spark-submit --master local[*] '
+            '--jars /opt/airflow/dags/a_nikiforuk/postgresql-42.7.2.jar '
+            '--name a_nikiforuk_citybikes_obt '
+            '/opt/airflow/dags/a_nikiforuk/a_nikiforuk_build_obt.py '
+            '{{ conn.conn_pg.host }} '
+            '{{ conn.conn_pg.port }} '
+            '{{ conn.conn_pg.login }} '
+            '{{ conn.conn_pg.password }}'
+        ),
     )
 
-    dag_start >> build_obt >> dag_end
+    check_dm = BashOperator(
+        task_id='check_dm',
+        bash_command='hdfs dfs -ls /user/a_nikiforuk/dm && hdfs dfs -count /user/a_nikiforuk/dm',
+    )
+
+    dag_start >> build_obt >> check_dm >> dag_end
